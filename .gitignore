@@ -1,0 +1,14 @@
+node_modules/
+www/
+dist/
+.angular/
+.ionic/
+android/
+ios/
+snap/
+.env
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
