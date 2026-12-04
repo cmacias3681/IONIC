@@ -1,0 +1,374 @@
+/* 
+:root {
+  --color-cabecera: #0f766e;
+  --color-boton: #0f766e;
+  --color-boton-hover: #115e59;
+  --fondo-app: #f0fdfa;
+  --fondo-tarjeta: #ffffff;
+  --fondo-tarjeta-completadas: #ecfdf5;
+  --borde-tarjeta: #5eead4;
+}
+
+ion-toolbar.cabecera-personalizada {
+  --background: var(--color-cabecera);
+  --color: #ffffff;
+}
+
+ion-content.fondo-agenda {
+  --background: var(--fondo-app);
+}
+
+.contenedor-agenda {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-bottom: 32px;
+}
+
+.bienvenida h1 {
+  margin: 0;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.bienvenida p {
+  margin: 4px 0 18px 0;
+  color: #475569;
+}
+
+.rejilla-resumen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.tarjeta-resumen,
+.tarjeta-tarea {
+  --background: var(--fondo-tarjeta);
+  border-radius: 24px 8px 24px 8px;
+  border: 1px solid var(--borde-tarjeta);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  margin: 0;
+}
+
+.tarjeta-completadas {
+  --background: var(--fondo-tarjeta-completadas);
+  border-color: #6ee7b7;
+}
+
+.resumen-numero {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--color-cabecera);
+  line-height: 1.15;
+  margin: 6px 0;
+}
+
+.resumen-numero.completadas-numero {
+  color: #047857;
+}
+
+.titulo-seccion h2 {
+  margin: 16px 0 10px 0;
+  font-size: 1.2rem;
+  color: #0f172a;
+}
+
+.cargando {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.lista-tareas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+  background: transparent;
+}
+
+.fila-tarea {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fila-tarea-izq {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icono-tarea {
+  font-size: 1.5rem;
+  color: var(--color-cabecera);
+  flex-shrink: 0;
+}
+
+.titulo-tarea {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.tarea-completada {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.hora-tarea {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.acciones-tarea {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  color: #64748b;
+  padding: 16px;
+}
+
+.acciones-inferiores {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#btnNuevaTarea {
+  --background: var(--color-boton);
+  --background-hover: var(--color-boton-hover);
+  --background-activated: var(--color-boton-hover);
+  --color: #ffffff;
+  --border-radius: 14px;
+}
+
+#btnConfirmarResumen {
+  --color: var(--color-boton);
+  --border-color: var(--color-boton);
+  --background-hover: rgba(15, 118, 110, 0.08);
+  --border-radius: 14px;
+}
+
+.caja-confirmacion {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border-radius: 16px 6px 16px 6px;
+  background: #ccfbf1;
+  border: 1px solid #2dd4bf;
+  color: #115e59;
+  font-weight: 600;
+}*/
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+html,
+body {
+
+    height: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+ion-app {
+
+    display: block;
+
+    height: 100%;
+
+}
+
+
+/* =====================================
+   FONDO DE LA APLICACIÓN
+===================================== */
+
+ion-content {
+
+    --background: #F4F6FA;
+
+}
+
+
+/* =====================================
+   BIENVENIDA
+===================================== */
+
+.bienvenida {
+
+    margin: 12px 4px 20px;
+
+}
+
+.bienvenida h1 {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin-bottom: 6px;
+
+}
+
+.bienvenida p {
+
+    color: #666666;
+
+    margin-top: 0;
+
+}
+
+
+/* =====================================
+   TARJETA DE RESUMEN
+===================================== */
+
+.tarjeta-resumen {
+
+    background: white;
+
+    border-radius: 16px;
+
+    margin: 0 0 24px;
+
+    box-shadow:
+        0 3px 12px rgba(0, 0, 0, 0.06);
+
+}
+
+.tarjeta-resumen p {
+
+    color: #666666;
+
+}
+
+.resumen-numero {
+
+    font-size: 42px;
+
+    font-weight: bold;
+
+    color: #2456A6;
+
+    margin: 10px 0;
+
+}
+
+
+/* =====================================
+   TITULOS DE SECCION
+===================================== */
+
+.titulo-seccion {
+
+    margin: 20px 4px 12px;
+
+}
+
+.titulo-seccion h2 {
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+}
+
+
+/* =====================================
+   LISTA DE TAREAS
+===================================== */
+
+.lista-tareas {
+
+    background: transparent;
+
+}
+
+.lista-tareas ion-item {
+
+    --background: white;
+
+    --border-radius: 10px;
+
+    margin-bottom: 8px;
+
+}
+
+
+/* =====================================
+   TARJETAS GENERALES
+===================================== */
+
+ion-card {
+
+    border-radius: 14px;
+
+}
+
+
+/* =====================================
+   AVATAR
+===================================== */
+
+.avatar-iniciales {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #DCE8FA;
+
+    color: #2456A6;
+
+    font-weight: bold;
+
+    border-radius: 50%;
+
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+ion-button {
+
+    --border-radius: 12px;
+
+}
+
+
+/* =====================================
+   DISEÑO ADAPTABLE
+===================================== */
+
+@media (min-width: 768px) {
+
+    ion-content::part(scroll) {
+
+        max-width: 750px;
+
+        margin: auto;
+
+    }
+
+}

@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/tarde/mi-octaba-app",
+  "configFile": null,
+  "mode": "development",
+  "pid": 17091,
+  "startTime": "linux:1796393263:903569",
+  "urls": {
+    "local": [
+      "http://localhost:5174/"
+    ],
+    "network": []
+  }
+}
